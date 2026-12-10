@@ -54,6 +54,7 @@ I'm a **Network / Cloud Administrator** based in Lahore, Pakistan. I look after 
 | Project | What it is |
 |---|---|
 | [**Daily To-Do**](https://github.com/usamabhatti7/daily-todo) | An open source daily task tracker for Windows, Android and the web, with a History record of every task. Built under **UB Labs** with Tauri, Kotlin and Jetpack Compose. |
+| [**Report Tracker**](https://github.com/usamabhatti7/report-tracker) | An open source app for Windows and the web that logs how many users or reports are done each day for A, B and C Range, with accounts, a team dashboard for admins, Excel import and export, and light and dark mode. Built under **UB Labs** with Go and Supabase. [Open it in your browser](https://usamabhatti7.github.io/report-tracker/). |
 
 ## 🎓 Education
 
