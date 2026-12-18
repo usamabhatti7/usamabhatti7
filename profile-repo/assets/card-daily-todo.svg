@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" role="img" aria-label="Daily To-Do">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1226"/><stop offset="1" stop-color="#171a40"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter><clipPath id="cl"><rect x="3" y="3" width="634" height="264" rx="20"/></clipPath></defs>
+<rect x="3" y="3" width="634" height="264" rx="20" fill="url(#bg)"/>
+<g clip-path="url(#cl)"><circle r="90" fill="#4f46e5" opacity=".35" filter="url(#bl)"><animate attributeName="cx" values="60;300;60" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="20;240;20" dur="7s" repeatCount="indefinite"/></circle>
+<circle r="90" fill="#06b6d4" opacity=".3" filter="url(#bl)"><animate attributeName="cx" values="600;380;600" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="250;40;250" dur="8s" repeatCount="indefinite"/></circle>
+<rect x="-200" y="0" width="160" height="270" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-300;900" dur="5s" repeatCount="indefinite"/></rect></g>
+<rect x="3" y="3" width="634" height="264" rx="20" fill="none" stroke="url(#g)" stroke-width="3" stroke-dasharray="180 1400" pathLength="1580"><animate attributeName="stroke-dashoffset" values="0;-1580" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="3" y="3" width="634" height="264" rx="20" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1.5"/>
+<g transform="translate(66 66)"><animateTransform attributeName="transform" type="translate" values="66 68;66 62;66 68" dur="3.6s" repeatCount="indefinite"/><rect x="-34" y="-34" width="68" height="68" rx="18" fill="url(#g)"/><g><rect x="-14" y="-16" width="28" height="32" rx="5" fill="none" stroke="#fff" stroke-width="3"/><path d="M-7 -4l4 4 8-8M-7 8h14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g font-family="'Segoe UI Variable','Segoe UI',Inter,system-ui,-apple-system,Roboto,Arial,sans-serif"><text x="116" y="58" font-size="30" font-weight="800" fill="#fff">Daily To-Do</text>
+<text x="117" y="82" font-size="14" font-weight="600" fill="#a5b4fc" letter-spacing="1.5">TASK TRACKER · OPEN SOURCE</text>
+<text x="36" y="124" font-size="16" fill="#d7dcff">An open source daily task tracker with a History record</text>
+<text x="36" y="148" font-size="16" fill="#d7dcff">of every task you finish.</text>
+<rect x="36" y="208" width="71" height="28" rx="14" fill="#fff" fill-opacity=".09" stroke="#a5b4fc" stroke-opacity=".4"/><text x="71.5" y="227" text-anchor="middle" font-size="13" font-weight="600" fill="#e0e7ff">Tauri</text>
+<rect x="115" y="208" width="80" height="28" rx="14" fill="#fff" fill-opacity=".09" stroke="#a5b4fc" stroke-opacity=".4"/><text x="155.0" y="227" text-anchor="middle" font-size="13" font-weight="600" fill="#e0e7ff">Kotlin</text>
+<rect x="203" y="208" width="161" height="28" rx="14" fill="#fff" fill-opacity=".09" stroke="#a5b4fc" stroke-opacity=".4"/><text x="283.5" y="227" text-anchor="middle" font-size="13" font-weight="600" fill="#e0e7ff">Jetpack Compose</text>
+<text x="36" y="252" font-size="13" fill="#818cf8" font-weight="600">Windows  ·  Android  ·  Web</text></g></svg>

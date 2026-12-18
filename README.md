@@ -1,69 +1,136 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Usama Bhatti - Network / Cloud Administrator" width="100%">
+<img src="assets/header.svg" alt="Usama Bhatti - Cloud and DevOps Engineer, Network Administrator, Software Developer" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-usamabhatti604-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usamabhatti604)
-[![GitHub](https://img.shields.io/badge/GitHub-usamabhatti7-181717?logo=github&logoColor=white)](https://github.com/usamabhatti7)
-![Location](https://img.shields.io/badge/Lahore-Pakistan-0E7466)
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-usamabhatti604-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usamabhatti604)
+[![UB Labs](https://img.shields.io/badge/Built%20under-UB%20Labs-4f46e5?style=for-the-badge)](https://github.com/usamabhatti7)
+[![MyInventory](https://img.shields.io/badge/Latest%20release-MyInventory-06b6d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/usamabhatti7/my-inventory/releases/latest)
+![Profile views](https://komarev.com/ghpvc/?username=usamabhatti7&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" height="6">
+<br>
 
-## 👋 Hi, I'm Usama
+<div align="center">
+  <img src="assets/terminal.svg" alt="whoami" width="85%">
+</div>
 
-I'm a **Network / Cloud Administrator** based in Lahore, Pakistan. I look after multi-site LAN/WAN networks, firewalls and Windows and Microsoft identity environments, and I hold certifications across Cisco, Huawei, MikroTik, Fortinet and AWS. In my spare time I build small open source tools.
+<img src="assets/divider.svg" alt="" width="100%" height="4">
+
+## 👋 About me
+
+I'm a **Cloud and DevOps Engineer** and **Network Administrator** from Lahore who now also **builds software**. By day I keep multi-site networks, servers and cloud accounts running. In my own time, under **UB Labs**, I turn the problems I see at work into small, open source tools that real people can install and use.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ☁️ Cloud & DevOps
+AWS, Docker and Kubernetes. Identity with Microsoft Entra ID. Automation to make the boring parts run themselves.
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Network & Systems
+Multi-site LAN/WAN, FortiGate and WatchGuard firewalls, Windows Server and Active Directory, VoIP and vendor coordination. Network Administrator at Golden Pearl Cosmetics.
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 Developer
+Desktop, Android and web apps in Go, Python, Kotlin and Tauri. I ship installers, write the docs and keep the changelog.
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" alt="" width="100%" height="4">
+
+## 🛠️ Tools I've built
+
+Everything below is built under **UB Labs**. Click a card to open the project.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/usamabhatti7/daily-todo"><img src="assets/card-daily-todo.svg" alt="Daily To-Do" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/report-tracker"><img src="assets/card-report-tracker.svg" alt="Report Tracker" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/usamabhatti7/time-trail"><img src="assets/card-time-trail.svg" alt="Time Trail" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/my-inventory"><img src="assets/card-my-inventory.svg" alt="MyInventory" width="100%"></a></td>
+</tr>
+</table>
 
 <div align="center">
 
-<img src="assets/terminal.svg" alt="Terminal animation: whoami, role, certifications, location, what I am doing now" width="720">
+[![Download MyInventory](https://img.shields.io/badge/⬇%20Download-MyInventory%20for%20Windows-4f46e5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/usamabhatti7/my-inventory/releases/latest/download/MyInventory_Setup.exe)
 
 </div>
 
-## 🌐 What I do
+<img src="assets/divider.svg" alt="" width="100%" height="4">
 
-- **Role:** Network Administrator at **Golden Pearl Cosmetics**
-- **Networking:** multi-site LAN/WAN design and day-to-day operation
-- **Security:** FortiGate and WatchGuard firewalls
-- **Cloud and identity:** AWS (Solutions Architect certified) and Microsoft Entra ID alongside on-premises Active Directory
-- **Servers and voice:** Windows Server, Active Directory, VoIP
-- **Vendors:** coordination with ISPs and equipment vendors
+## 🧰 Toolbox
+
+**Cloud & DevOps**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Networking & Security**<br>
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+![Huawei](https://img.shields.io/badge/Huawei-FF0000?style=for-the-badge&logo=huawei&logoColor=white)
+![Microsoft Entra](https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+**Development**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52B0?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Data & Backend**<br>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Inno Setup](https://img.shields.io/badge/Inno%20Setup-264B99?style=for-the-badge)
+
+<img src="assets/divider.svg" alt="" width="100%" height="4">
 
 ## 🏅 Certifications
 
-![CCNA](https://img.shields.io/badge/CCNA-Cisco-1BA0D7?logo=cisco&logoColor=white)
-![Huawei](https://img.shields.io/badge/HCIA%20%C2%B7%20HCIP%20%C2%B7%20HCDA-Huawei-CF0A2C?logo=huawei&logoColor=white)
-![MTCNA](https://img.shields.io/badge/MTCNA-MikroTik-293239?logo=mikrotik&logoColor=white)
-![Fortinet](https://img.shields.io/badge/Fortinet-Certified%20Associate-EE3124?logo=fortinet&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Solutions%20Architect-232F3E?logo=amazonaws&logoColor=white)
+![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Huawei](https://img.shields.io/badge/Huawei-Certified-FF0000?style=for-the-badge&logo=huawei&logoColor=white)
+![MTCNA](https://img.shields.io/badge/MikroTik-MTCNA-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-Certified%20Associate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Solutions%20Architect-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-## 🛠️ Toolbox
-
-![FortiGate](https://img.shields.io/badge/FortiGate-firewalls-EE3124?logo=fortinet&logoColor=white)
-![WatchGuard](https://img.shields.io/badge/WatchGuard-firewalls-CC0000)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)
-![MikroTik](https://img.shields.io/badge/MikroTik-293239?logo=mikrotik&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?logo=microsoftazure&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?logo=microsoft&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?logo=windows&logoColor=white)
-![VoIP](https://img.shields.io/badge/VoIP-3CC4AE)
-
-## 🚀 Projects
-
-| Project | What it is |
-|---|---|
-| [**Daily To-Do**](https://github.com/usamabhatti7/daily-todo) | An open source daily task tracker for Windows, Android and the web, with a History record of every task. Built under **UB Labs** with Tauri, Kotlin and Jetpack Compose. |
-| [**Report Tracker**](https://github.com/usamabhatti7/report-tracker) | An open source app for Windows and the web that logs how many users or reports are done each day for A, B and C Range, with accounts, a team dashboard for admins, Excel import and export, and light and dark mode. Built under **UB Labs** with Go and Supabase. [Open it in your browser](https://usamabhatti7.github.io/report-tracker/). |
+<img src="assets/divider.svg" alt="" width="100%" height="4">
 
 ## 🎓 Education
 
-MSIT, University of Education, Lahore (2025–2027).
+**MSIT** - University of Education, Lahore (2025 - 2027)
 
-<img src="assets/divider.svg" alt="" width="100%" height="6">
+<img src="assets/divider.svg" alt="" width="100%" height="4">
+
+## 📫 Let's connect
 
 <div align="center">
 
-Based in Lahore, Pakistan · connect on [LinkedIn](https://www.linkedin.com/in/usamabhatti604)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usamabhatti604)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usamabhatti7)
+
+<sub>Open to freelance work in cloud, DevOps, networking and software.</sub>
 
 </div>
+
+<img src="assets/footer.svg" alt="" width="100%">
