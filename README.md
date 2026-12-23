@@ -2,7 +2,10 @@
 
 <img src="assets/header.svg" alt="Usama Bhatti - Cloud and DevOps Engineer, Network Administrator, Software Developer" width="100%">
 
-<br>
+<h1>Usama Bhatti</h1>
+
+<p><b>Cloud and DevOps Engineer · Network Administrator · Software Developer</b><br>
+Lahore, Pakistan · Open source tools by <b>UB Labs</b></p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-usamabhatti604-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usamabhatti604)
 [![UB Labs](https://img.shields.io/badge/Built%20under-UB%20Labs-4f46e5?style=for-the-badge)](https://github.com/usamabhatti7)
@@ -14,14 +17,27 @@
 <br>
 
 <div align="center">
-  <img src="assets/terminal.svg" alt="whoami" width="85%">
+  <img src="assets/terminal.svg" alt="Terminal animation: Usama Bhatti, Cloud and DevOps Engineer and Network Administrator in Lahore, Pakistan" width="85%">
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%" height="4">
 
 ## 👋 About me
 
-I'm a **Cloud and DevOps Engineer** and **Network Administrator** from Lahore who now also **builds software**. By day I keep multi-site networks, servers and cloud accounts running. In my own time, under **UB Labs**, I turn the problems I see at work into small, open source tools that real people can install and use.
+I'm **Usama Bhatti**, a **Cloud and DevOps Engineer** and **Network Administrator** based in **Lahore, Pakistan**. I work as Network Administrator at **Golden Pearl Cosmetics**, keeping multi-site LAN/WAN networks, FortiGate and WatchGuard firewalls, Windows Server, Active Directory, Microsoft Entra ID and AWS cloud accounts running. I hold certifications from **Cisco (CCNA), Huawei, MikroTik (MTCNA), Fortinet and AWS (Solutions Architect)**.
+
+I also **build software**. Under **UB Labs** I turn the problems I see at work into small, open source tools for Windows, Android and the web, such as **Report Tracker**, **Daily To-Do**, **Time Trail** and **MyInventory**. I ship the installers, write the docs and keep the changelogs.
+
+| | |
+|---|---|
+| **Name** | Usama Bhatti |
+| **Roles** | Cloud and DevOps Engineer, Network Administrator, Software Developer |
+| **Based in** | Lahore, Pakistan |
+| **Works at** | Golden Pearl Cosmetics (Network Administrator) |
+| **Software brand** | UB Labs |
+| **Certifications** | Cisco CCNA, Huawei, MikroTik MTCNA, Fortinet Certified Associate, AWS Solutions Architect |
+| **Studying** | MSIT, University of Education, Lahore (2025 - 2027) |
+| **Find me** | [LinkedIn](https://linkedin.com/in/usamabhatti604) · [GitHub](https://github.com/usamabhatti7) |
 
 <table>
 <tr>
@@ -54,12 +70,12 @@ Everything below is built under **UB Labs**. Click a card to open the project.
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/usamabhatti7/daily-todo"><img src="assets/card-daily-todo.svg" alt="Daily To-Do" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/usamabhatti7/report-tracker"><img src="assets/card-report-tracker.svg" alt="Report Tracker" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/daily-todo"><img src="assets/card-daily-todo.svg" alt="Daily To-Do, an open source task tracker by Usama Bhatti (UB Labs)" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/report-tracker"><img src="assets/card-report-tracker.svg" alt="Report Tracker, an open source Windows and web app by Usama Bhatti (UB Labs)" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/usamabhatti7/time-trail"><img src="assets/card-time-trail.svg" alt="Time Trail" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/usamabhatti7/my-inventory"><img src="assets/card-my-inventory.svg" alt="MyInventory" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/time-trail"><img src="assets/card-time-trail.svg" alt="Time Trail, an open source app by Usama Bhatti (UB Labs)" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/usamabhatti7/my-inventory"><img src="assets/card-my-inventory.svg" alt="MyInventory, an open source Windows inventory app by Usama Bhatti (UB Labs)" width="100%"></a></td>
 </tr>
 </table>
 
@@ -122,14 +138,14 @@ Everything below is built under **UB Labs**. Click a card to open the project.
 
 <img src="assets/divider.svg" alt="" width="100%" height="4">
 
-## 📫 Let's connect
+## 📫 Connect with Usama Bhatti
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/usamabhatti604)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usamabhatti7)
 
-<sub>Open to freelance work in cloud, DevOps, networking and software.</sub>
+<sub>Usama Bhatti · Cloud and DevOps Engineer and Network Administrator, Lahore, Pakistan · Open to freelance work in cloud, DevOps, networking and software.</sub>
 
 </div>
 
